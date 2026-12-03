@@ -57,26 +57,26 @@
         // Sesion 27: Funciones recursivas
         int m = 8; 
         //Definicion 
-        int Funcion(int m, int i)
+        int FuncionR(int m, int i)
             {
-                if (i == 1)
+                if (i == 1)//Caso base 
                 {
                     return 1;
                 }
                 else // Caso recursivo 
                 {
-                    if (m% i == 0)
+                    if (m % i == 0)
                     {
-                        return 1 + Funcion(m, i - 1); 
+                        return 1 + FuncionR(m, i - 1); 
                     }
                     else
                     {
-                        return 0 + Funcion(m, i - 1);
+                        return 0 + FuncionR(m, i - 1);
                     }
                 }
             }
             //Invocacion e impresion 
-            Console.WriteLine($"Devolucion: {Funcion(m, m)}");
+            Console.WriteLine($"Devolucion: {FuncionR(m, m)}");
         }
     }
 }
